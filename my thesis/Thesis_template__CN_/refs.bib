@@ -1,0 +1,157 @@
+% ================ bib: Use IEEE ================
+@IEEEtranBSTCTL{bstctl:nodash,
+ CTLdash_repeated_names = "no",
+}
+% 如果Reference中有部分標題須維持大小寫(e.g. CUDA)，需要用大括號框住。
+% 如：title={ xxxxxx {CUDA} xxxx {Gaussian} xxxx }
+% ===============================================
+
+@inproceedings{FCN,
+  title={Fully convolutional networks for semantic segmentation},
+  author={Long, Jonathan and Shelhamer, Evan and Darrell, Trevor},
+  booktitle={IEEE Conference on Computer Vision and Pattern Recognition},
+  pages={3431--3440},
+  year={2015}
+}
+    
+@article{torch,
+  title={Automatic differentiation in pytorch},
+  author={Paszke, Adam and Gross, Sam and Chintala, Soumith and Chanan, Gregory and Yang, Edward and DeVito, Zachary and Lin, Zeming and Desmaison, Alban and Antiga, Luca and Lerer, Adam},
+  year={2017}
+}
+  
+@book{qft,
+  title={Hypercomplex spectral transformations},
+  author={Ell, Todd Anthony},
+  year={1992},
+  publisher={University of Minnesota}
+}
+
+% --------------------------------------------------------
+% @misc{COCO,
+%       title={Microsoft COCO: Common Objects in Context},
+%       author={Tsung-Yi Lin and Michael Maire and Serge Belongie and Lubomir Bourdev and Ross Girshick and James Hays and Pietro Perona and Deva Ramanan and C. Lawrence Zitnick and Piotr Dollár},
+%       year={2015},
+%       eprint={1405.0312},
+%       archivePrefix={arXiv},
+%       primaryClass={cs.CV}
+% }
+
+% book 全名+縮寫
+% % doi issn url都拿掉
+
+% ============================================================
+% ===============  論文引用文獻 (Thesis refs)  ===============
+% ============================================================
+
+% ---------- ★ 需要算式 (core methods) ----------
+
+% DeepONet — branch–trunk 內積算子分解 (§2.1, §3.3)
+@article{deeponet,
+  title={Learning nonlinear operators via {DeepONet} based on the universal approximation theorem of operators},
+  author={Lu, Lu and Jin, Pengzhan and Pang, Guofei and Zhang, Zhongqiang and Karniadakis, George Em},
+  journal={Nature Machine Intelligence},
+  volume={3},
+  number={3},
+  pages={218--229},
+  year={2021},
+  publisher={Nature Publishing Group}
+}
+
+% FEDONet — 可學 Fourier 時間 trunk (§2.1, §3.3.2). arXiv preprint.
+@misc{fedonet,
+  title={{FEDONet}: {Fourier}-Embedded {DeepONet} for Spectrally Accurate Operator Learning},
+  author={Sojitra, Arth and Dhingra, Mrigank and San, Omer},
+  year={2025},
+  eprint={2509.12344},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG}
+}
+
+% Lee et al. 2024 — NCU CNN-BASE, WRF-CMAQ+CNN, SOTA 6.88 (參考方法/指標)
+@article{lee2024,
+  title={Enhancing real-time {PM2.5} forecasts: A hybrid approach of {WRF-CMAQ} model and {CNN} algorithm},
+  author={Lee, Yi-Ju and Cheng, Fang-Yi and Chien, Hsiao-Chen and Lin, Yuan-Chien and Sun, Min-Te},
+  journal={Atmospheric Environment},
+  volume={338},
+  pages={120835},
+  year={2024},
+  publisher={Elsevier}
+}
+
+% FPCA / PACE — 稀疏縱向資料的函數型主成分 (§2.2, §3.2)
+@article{yao2005,
+  title={Functional data analysis for sparse longitudinal data},
+  author={Yao, Fang and M{\"u}ller, Hans-Georg and Wang, Jane-Ling},
+  journal={Journal of the American Statistical Association},
+  volume={100},
+  number={470},
+  pages={577--590},
+  year={2005},
+  publisher={Taylor \& Francis}
+}
+
+% Ramsay & Silverman — FDA 教科書 (FPCA 與 FLM 依據)
+@book{ramsay2005,
+  title={Functional Data Analysis},
+  author={Ramsay, James O. and Silverman, Bernard W.},
+  edition={2},
+  year={2005},
+  publisher={Springer}
+}
+
+% ---------- 引用即可 (cite only) ----------
+
+% DKL — Deep Kernel Learning (§1.1, 一句帶過)
+@inproceedings{dkl,
+  title={Deep Kernel Learning},
+  author={Wilson, Andrew Gordon and Hu, Zhiting and Salakhutdinov, Ruslan and Xing, Eric P.},
+  booktitle={Proceedings of the 19th International Conference on Artificial Intelligence and Statistics (AISTATS)},
+  series={PMLR},
+  volume={51},
+  pages={370--378},
+  year={2016}
+}
+
+% Entity Embeddings — 類別變數嵌入, station embedding 依據 (§3.3.3, 選用)
+@misc{entityembed,
+  title={Entity Embeddings of Categorical Variables},
+  author={Guo, Cheng and Berkhahn, Felix},
+  year={2016},
+  eprint={1604.06737},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG}
+}
+
+% FAM — Functional Additive Models (§4.2 baseline)
+@article{fam2008,
+  title={Functional Additive Models},
+  author={M{\"u}ller, Hans-Georg and Yao, Fang},
+  journal={Journal of the American Statistical Association},
+  volume={103},
+  number={484},
+  pages={1534--1544},
+  year={2008},
+  publisher={Taylor \& Francis}
+}
+
+% CAMS — Copernicus Atmosphere Monitoring Service 全球大氣成分 (資料引用)
+@article{cams2019,
+  title={The {CAMS} reanalysis of atmospheric composition},
+  author={Inness, Antje and Ades, Melanie and Agust{\'i}-Panareda, Anna and Barr{\'e}, J{\'e}r{\^o}me and Benedictow, Anna and Blechschmidt, Anne-Marlene and Dominguez, Juan Jose and Engelen, Richard and Eskes, Henk and Flemming, Johannes and others},
+  journal={Atmospheric Chemistry and Physics},
+  volume={19},
+  number={6},
+  pages={3515--3556},
+  year={2019},
+  publisher={Copernicus GmbH}
+}
+
+% 台灣 AQI 標準 — 環境部 PM2.5 24h 分級 (§3.6)
+@misc{moenv_aqi,
+  title={空氣品質指標 ({AQI})},
+  author={{中華民國環境部 (Ministry of Environment, Taiwan)}},
+  howpublished={\url{https://airtw.moenv.gov.tw/}},
+  note={PM2.5 24-hour 分級標準},
+  year={2024}
+}
